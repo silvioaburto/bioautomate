@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Amyris.Device.Controllers">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\Amyris.Device.Controllers.dll</HintPath>
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Aliases>global</Aliases>
+    </Reference>
+    <Reference Include="AxVSTACKBIONETLib">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\AxVSTACKBIONETLib.dll</HintPath>
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Aliases>global</Aliases>
+    </Reference>
+    <Reference Include="Interop.VSTACKBIONETLib">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\Interop.VSTACKBIONETLib.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+      <Aliases>global</Aliases>
+    </Reference>
+    <Reference Include="VSTACKBIONETLib">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\VSTACKBIONETLib.dll</HintPath>
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Aliases>global</Aliases>
+    </Reference>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,8 @@
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.csproj.AssemblyReference.cache
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.csproj.ResolveComReference.cache
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.Form1.resources
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.csproj.GenerateResource.cache
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.AssemblyInfoInputs.cache
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.AssemblyInfo.cs
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\biomautomate\obj\Debug\netcoreapp3.0\biomautomate.csproj.CoreCompileInputs.cache

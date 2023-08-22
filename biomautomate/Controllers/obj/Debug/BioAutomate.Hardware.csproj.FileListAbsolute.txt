@@ -1,0 +1,6 @@
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\Controllers\bin\Debug\Controllers.dll
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\Controllers\bin\Debug\Controllers.pdb
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\Controllers\obj\Debug\BioAutomate.Hardware.csproj.AssemblyReference.cache
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\Controllers\obj\Debug\BioAutomate.Hardware.csproj.CoreCompileInputs.cache
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\Controllers\obj\Debug\Controllers.dll
+C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\Controllers\obj\Debug\Controllers.pdb

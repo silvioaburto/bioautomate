@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <COMReference Include="{215d64d2-031c-33c7-96e3-61794cd1ee61}">
+      <WrapperTool>tlbimp</WrapperTool>
+      <VersionMinor>4</VersionMinor>
+      <VersionMajor>2</VersionMajor>
+      <Guid>215d64d2-031c-33c7-96e3-61794cd1ee61</Guid>
+    </COMReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Amyris.Device.Controllers">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\Amyris.Device.Controllers.dll</HintPath>
+    </Reference>
+    <Reference Include="AxVSTACKBIONETLib">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\AxVSTACKBIONETLib.dll</HintPath>
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Interop.VSTACKBIONETLib">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\Interop.VSTACKBIONETLib.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="VSTACKBIONETLib">
+      <HintPath>..\..\..\..\..\..\Desktop\Lab Orchestrator\lab-orchestrator-deprecated\Assemblies\Amyris\VSTACKBIONETLib.dll</HintPath>
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+  </ItemGroup>
+
+</Project>
