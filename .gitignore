@@ -1,0 +1,12 @@
+.vs/
+obj
+.obj/
+.bin/
+*_log*
+*.pdb
+*.dll
+*.csv
+bin/
+*.exe
+.ionide/
+packages/
