@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{94CB0D31-3017-4E51-BB2F-C2FA0CE024F3}</ProjectGuid>
+    <ProjectGuid>{E7B30295-C83A-4C7C-8354-E6C0890BFC78}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>BioAutomate.WinForm</RootNamespace>
     <AssemblyName>BioAutomate.WinForm</AssemblyName>

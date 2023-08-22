@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("Bioautomate.Library")]
+[assembly: AssemblyTitle("BioAutomate.Library")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("HP")]
-[assembly: AssemblyProduct("Bioautomate.Library")]
+[assembly: AssemblyProduct("BioAutomate.Library")]
 [assembly: AssemblyCopyright("Copyright © HP 2023")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("ff39b978-6afb-40b3-98f8-91cc90df4760")]
+[assembly: Guid("2463aa72-f808-463c-bd96-1fcbf80bada6")]
 
 // Version information for an assembly consists of the following four values:
 //
