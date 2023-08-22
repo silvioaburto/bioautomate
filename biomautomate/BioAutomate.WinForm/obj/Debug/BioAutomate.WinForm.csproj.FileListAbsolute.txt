@@ -1,9 +1,0 @@
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\bin\Debug\BioAutomate.WinForm.exe.config
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\bin\Debug\BioAutomate.WinForm.exe
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\bin\Debug\BioAutomate.WinForm.pdb
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\obj\Debug\BioAutomate.WinForm.csproj.AssemblyReference.cache
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\obj\Debug\BioAutomate.WinForm.Properties.Resources.resources
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\obj\Debug\BioAutomate.WinForm.csproj.GenerateResource.cache
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\obj\Debug\BioAutomate.WinForm.csproj.CoreCompileInputs.cache
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\obj\Debug\BioAutomate.WinForm.exe
-C:\Users\silvi\OneDrive\Documentos\projects\bioautomate\biomautomate\BioAutomate.WinForm\obj\Debug\BioAutomate.WinForm.pdb
