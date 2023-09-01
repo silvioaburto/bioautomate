@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BioAutomate.Controllers
 {
-    public class Class1
+    public class Base
     {
     }
 }

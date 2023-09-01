@@ -3,7 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.7.34009.444
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioAutomate.Hardware", "BioAutomate.Hardware\BioAutomate.Hardware.csproj", "{30AAEFAE-7F99-49AC-905C-3E629AFAC75D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioAutomate.Library", "BioAutomate.Library\BioAutomate.Library.csproj", "{2463AA72-F808-463C-BD96-1FCBF80BADA6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioAutomate.Controllers", "BioAutomate.Controllers\BioAutomate.Controllers.csproj", "{4E402400-ACEB-473A-9F33-BE1090E21386}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioAutomate.Controllers.CLI", "BioAutomate.Controllers.CLI\BioAutomate.Controllers.CLI.csproj", "{05EBCAFC-AE80-4D17-B15C-608C27625881}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BioAutomate.WPF", "BioAutomate.WPF\BioAutomate.WPF.csproj", "{C247A099-216E-4F80-8033-B1664441FFFB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +17,22 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{30AAEFAE-7F99-49AC-905C-3E629AFAC75D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{30AAEFAE-7F99-49AC-905C-3E629AFAC75D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{30AAEFAE-7F99-49AC-905C-3E629AFAC75D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{30AAEFAE-7F99-49AC-905C-3E629AFAC75D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2463AA72-F808-463C-BD96-1FCBF80BADA6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2463AA72-F808-463C-BD96-1FCBF80BADA6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2463AA72-F808-463C-BD96-1FCBF80BADA6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2463AA72-F808-463C-BD96-1FCBF80BADA6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E402400-ACEB-473A-9F33-BE1090E21386}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E402400-ACEB-473A-9F33-BE1090E21386}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E402400-ACEB-473A-9F33-BE1090E21386}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E402400-ACEB-473A-9F33-BE1090E21386}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05EBCAFC-AE80-4D17-B15C-608C27625881}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05EBCAFC-AE80-4D17-B15C-608C27625881}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05EBCAFC-AE80-4D17-B15C-608C27625881}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05EBCAFC-AE80-4D17-B15C-608C27625881}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C247A099-216E-4F80-8033-B1664441FFFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C247A099-216E-4F80-8033-B1664441FFFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C247A099-216E-4F80-8033-B1664441FFFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C247A099-216E-4F80-8033-B1664441FFFB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
