@@ -14,7 +14,7 @@ namespace BioAutomate.Library.Models
 
         public DeviceType Type { get; set; }
 
-        public DeviceState State { get; set; }
+        public StateType State { get; set; }
 
         public bool Connect()
         {
@@ -24,6 +24,16 @@ namespace BioAutomate.Library.Models
         public bool Disconnect()
         {
             throw new NotImplementedException();
+        }
+
+
+        public enum StateType
+        {
+            Busy,
+            Idle,
+            Ready,
+            Error,
+            Simulation
         }
 
         public enum DeviceType

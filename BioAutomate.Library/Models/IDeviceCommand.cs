@@ -10,6 +10,8 @@ namespace BioAutomate.Library.Models
     {
         int Execute();
         Task<int> ExecuteAsync();
+
+        bool CanExecute();
     
     
     }

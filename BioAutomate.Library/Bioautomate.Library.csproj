@@ -33,6 +33,7 @@
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -41,12 +42,30 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Models\CommandInputs.cs" />
+    <Compile Include="Models\CommandOutputs.cs" />
+    <Compile Include="Models\Device.cs" />
+    <Compile Include="States\DeviceBaseState.cs" />
+    <Compile Include="Models\DeviceCommand.cs" />
+    <Compile Include="States\DeviceConnectedState.cs" />
+    <Compile Include="States\DeviceDisabledState.cs" />
+    <Compile Include="States\DeviceErroredState.cs" />
+    <Compile Include="States\DeviceIdleState.cs" />
+    <Compile Include="States\DeviceNotConnectedState.cs" />
+    <Compile Include="States\DeviceReadyState.cs" />
+    <Compile Include="States\DeviceRunningState.cs" />
+    <Compile Include="States\DeviceSimulatedState.cs" />
+    <Compile Include="States\DeviceStateManager.cs" />
+    <Compile Include="Models\IDevice.cs" />
+    <Compile Include="Models\IDeviceCommand.cs" />
+    <Compile Include="Models\INonDeviceCommand.cs" />
+    <Compile Include="Models\NonDeviceCommand.cs" />
+    <Compile Include="Models\Variable.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Auth\" />
     <Folder Include="Data\" />
-    <Folder Include="Models\" />
     <Folder Include="Resources\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

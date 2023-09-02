@@ -66,5 +66,16 @@ namespace BioAutomate.Library.Models
             return Task.Run(() => Execute());
         }
 
+        public bool CanExecute()
+        {
+            if(Device.State == Device.StateType.Ready)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
     }
 }
