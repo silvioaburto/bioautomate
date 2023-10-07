@@ -8,5 +8,7 @@ namespace BioAutomate.Library.Models
 {
     internal class LabWorkflow
     {
+    
+    
     }
 }

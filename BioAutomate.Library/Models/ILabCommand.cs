@@ -6,7 +6,13 @@ using System.Threading.Tasks;
 
 namespace BioAutomate.Library.Models
 {
-    internal interface INonDeviceCommand
+    interface ILabCommand
     {
+        int Execute();
+        Task<int> ExecuteAsync();
+
+        bool CanExecute();
+    
+    
     }
 }

@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BioAutomate.Library.Models
+namespace BioAutomate.Library.Data
 {
-    internal class Logger
+    internal class PostgresDb
     {
     }
 }

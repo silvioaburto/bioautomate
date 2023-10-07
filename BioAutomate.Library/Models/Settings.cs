@@ -6,7 +6,8 @@ using System.Threading.Tasks;
 
 namespace BioAutomate.Library.Models
 {
-    internal class Settings
+    public class Settings
     {
+        public string[]
     }
 }

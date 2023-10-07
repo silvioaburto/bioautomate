@@ -7,12 +7,18 @@ using System.Threading.Tasks;
 
 namespace BioAutomate.Library.Models
 {
-    public class DeviceCommand : IDeviceCommand
+    public class LabCommand : ILabCommand
     {
 
         public string Name { get; set; }
         private Device _device;   
-
+        private bool IsDeviceCommand
+        {
+            get
+            {
+                return _device != null;
+            }
+        }
         internal Device Device { get => _device; set => _device = value; }
 
         private Action _commandAction;
@@ -68,13 +74,20 @@ namespace BioAutomate.Library.Models
 
         public bool CanExecute()
         {
-            if(Device.State == Device.StateType.Ready)
+            if(IsDeviceCommand)
             {
-                return true;
+                if(Device.State  == Device.StateType.Ready)
+                {
+                    return true;
+                }
+                else
+                {
+                    return false;
+                }
             }
             else
             {
-                return false;
+                return true;
             }
         }
     }

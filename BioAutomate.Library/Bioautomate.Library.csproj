@@ -42,11 +42,21 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Data\MSQLDb.cs" />
+    <Compile Include="Data\PostgresDb.cs" />
+    <Compile Include="Data\Uploader.cs" />
     <Compile Include="Models\CommandInputs.cs" />
     <Compile Include="Models\CommandOutputs.cs" />
     <Compile Include="Models\Device.cs" />
+    <Compile Include="Models\Engine.cs" />
+    <Compile Include="Models\LabProcess.cs" />
+    <Compile Include="Models\Labware.cs" />
+    <Compile Include="Models\LabWorkflow.cs" />
+    <Compile Include="Data\Logger.cs" />
+    <Compile Include="Models\Planner.cs" />
+    <Compile Include="Models\Settings.cs" />
     <Compile Include="States\DeviceBaseState.cs" />
-    <Compile Include="Models\DeviceCommand.cs" />
+    <Compile Include="Models\LabCommand.cs" />
     <Compile Include="States\DeviceConnectedState.cs" />
     <Compile Include="States\DeviceDisabledState.cs" />
     <Compile Include="States\DeviceErroredState.cs" />
@@ -57,15 +67,12 @@
     <Compile Include="States\DeviceSimulatedState.cs" />
     <Compile Include="States\DeviceStateManager.cs" />
     <Compile Include="Models\IDevice.cs" />
-    <Compile Include="Models\IDeviceCommand.cs" />
-    <Compile Include="Models\INonDeviceCommand.cs" />
-    <Compile Include="Models\NonDeviceCommand.cs" />
+    <Compile Include="Models\ILabCommand.cs" />
     <Compile Include="Models\Variable.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Auth\" />
-    <Folder Include="Data\" />
     <Folder Include="Resources\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
